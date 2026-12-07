@@ -81,22 +81,23 @@ I'm a passionate developer focused on building scalable, responsive, and user-fr
 
 ---
 
-## 📊 GitHub Analytics
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=sambit2917&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=sambit2917&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
     height="180"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sambit2917&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sambit2917&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
     height="180"
     alt="Most Used Languages"
   />
 </p>
 
-## 🔥 Contribution Streak
+<h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
   <img
@@ -105,7 +106,7 @@ I'm a passionate developer focused on building scalable, responsive, and user-fr
   />
 </p>
 
-## 📈 Contribution Activity
+<h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
   <img
